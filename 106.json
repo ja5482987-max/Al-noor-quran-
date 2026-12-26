@@ -1,0 +1,205 @@
+{
+  "schemaVersion": 1,
+  "surahNumber": 106,
+  "surahName": "Quraish",
+  "source": "AlQuran Cloud API",
+  "generatedAt": "2026-12-26T18:21:03.243Z",
+  "scriptIdentifier": "quran-indopak-nastaleeq",
+  "editionIdentifiers": [
+    "quran-uthmani",
+    "en.sahih",
+    "ur.jalandhry"
+  ],
+  "editions": [
+    {
+      "number": 106,
+      "name": "سُورَةُ قُرَيۡشٍ",
+      "englishName": "Quraish",
+      "englishNameTranslation": "Quraysh",
+      "revelationType": "Meccan",
+      "numberOfAyahs": 4,
+      "ayahs": [
+        {
+          "number": 6194,
+          "text": "لِاِیْلٰفِ قُرَیْشٍ ۟ۙ",
+          "numberInSurah": 1,
+          "juz": 30,
+          "manzil": 7,
+          "page": 602,
+          "ruku": 548,
+          "hizbQuarter": 240,
+          "sajda": false
+        },
+        {
+          "number": 6195,
+          "text": "اٖلٰفِهِمْ رِحْلَةَ الشِّتَآءِ وَالصَّیْفِ ۟ۚ",
+          "numberInSurah": 2,
+          "juz": 30,
+          "manzil": 7,
+          "page": 602,
+          "ruku": 548,
+          "hizbQuarter": 240,
+          "sajda": false
+        },
+        {
+          "number": 6196,
+          "text": "فَلْیَعْبُدُوْا رَبَّ هٰذَا الْبَیْتِ ۟ۙ",
+          "numberInSurah": 3,
+          "juz": 30,
+          "manzil": 7,
+          "page": 602,
+          "ruku": 548,
+          "hizbQuarter": 240,
+          "sajda": false
+        },
+        {
+          "number": 6197,
+          "text": "الَّذِیْۤ اَطْعَمَهُمْ مِّنْ جُوْعٍ ۙ۬ وَّاٰمَنَهُمْ مِّنْ خَوْفٍ ۟۠",
+          "numberInSurah": 4,
+          "juz": 30,
+          "manzil": 7,
+          "page": 602,
+          "ruku": 548,
+          "hizbQuarter": 240,
+          "sajda": false
+        }
+      ],
+      "edition": {
+        "identifier": "quran-uthmani",
+        "language": "ar",
+        "name": "القرآن الكريم برسم العثماني (uthmani)",
+        "englishName": "Uthmani",
+        "format": "text",
+        "type": "quran",
+        "direction": "rtl"
+      },
+      "scriptIdentifier": "quran-indopak-nastaleeq"
+    },
+    {
+      "number": 106,
+      "name": "سُورَةُ قُرَيۡشٍ",
+      "englishName": "Quraish",
+      "englishNameTranslation": "Quraysh",
+      "revelationType": "Meccan",
+      "numberOfAyahs": 4,
+      "ayahs": [
+        {
+          "number": 6194,
+          "text": "For the accustomed security of the Quraysh -",
+          "numberInSurah": 1,
+          "juz": 30,
+          "manzil": 7,
+          "page": 602,
+          "ruku": 548,
+          "hizbQuarter": 240,
+          "sajda": false
+        },
+        {
+          "number": 6195,
+          "text": "Their accustomed security [in] the caravan of winter and summer -",
+          "numberInSurah": 2,
+          "juz": 30,
+          "manzil": 7,
+          "page": 602,
+          "ruku": 548,
+          "hizbQuarter": 240,
+          "sajda": false
+        },
+        {
+          "number": 6196,
+          "text": "Let them worship the Lord of this House,",
+          "numberInSurah": 3,
+          "juz": 30,
+          "manzil": 7,
+          "page": 602,
+          "ruku": 548,
+          "hizbQuarter": 240,
+          "sajda": false
+        },
+        {
+          "number": 6197,
+          "text": "Who has fed them, [saving them] from hunger and made them safe, [saving them] from fear.",
+          "numberInSurah": 4,
+          "juz": 30,
+          "manzil": 7,
+          "page": 602,
+          "ruku": 548,
+          "hizbQuarter": 240,
+          "sajda": false
+        }
+      ],
+      "edition": {
+        "identifier": "en.sahih",
+        "language": "en",
+        "name": "Saheeh International",
+        "englishName": "Saheeh International",
+        "format": "text",
+        "type": "translation",
+        "direction": "ltr"
+      }
+    },
+    {
+      "number": 106,
+      "name": "سُورَةُ قُرَيۡشٍ",
+      "englishName": "Quraish",
+      "englishNameTranslation": "Quraysh",
+      "revelationType": "Meccan",
+      "numberOfAyahs": 4,
+      "ayahs": [
+        {
+          "number": 6194,
+          "text": "قریش کے مانوس کرنے کے سبب",
+          "numberInSurah": 1,
+          "juz": 30,
+          "manzil": 7,
+          "page": 602,
+          "ruku": 548,
+          "hizbQuarter": 240,
+          "sajda": false
+        },
+        {
+          "number": 6195,
+          "text": "(یعنی) ان کو جاڑے اور گرمی کے سفر سے مانوس کرنے کے سبب",
+          "numberInSurah": 2,
+          "juz": 30,
+          "manzil": 7,
+          "page": 602,
+          "ruku": 548,
+          "hizbQuarter": 240,
+          "sajda": false
+        },
+        {
+          "number": 6196,
+          "text": "لوگوں کو چاہیئے کہ (اس نعمت کے شکر میں) اس گھر کے مالک کی عبادت کریں",
+          "numberInSurah": 3,
+          "juz": 30,
+          "manzil": 7,
+          "page": 602,
+          "ruku": 548,
+          "hizbQuarter": 240,
+          "sajda": false
+        },
+        {
+          "number": 6197,
+          "text": "جس نے ان کو بھوک میں کھانا کھلایا اور خوف سے امن بخشا",
+          "numberInSurah": 4,
+          "juz": 30,
+          "manzil": 7,
+          "page": 602,
+          "ruku": 548,
+          "hizbQuarter": 240,
+          "sajda": false
+        }
+      ],
+      "edition": {
+        "identifier": "ur.jalandhry",
+        "language": "ur",
+        "name": "جالندہری",
+        "englishName": "Fateh Muhammad Jalandhry",
+        "format": "text",
+        "type": "translation",
+        "direction": "rtl"
+      }
+    }
+  ]
+}

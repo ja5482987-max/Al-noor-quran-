@@ -1,0 +1,667 @@
+{
+  "schemaVersion": 1,
+  "surahNumber": 49,
+  "surahName": "Al-Hujuraat",
+  "source": "AlQuran Cloud API",
+  "generatedAt": "2026-12-26T18:20:17.136Z",
+  "scriptIdentifier": "quran-indopak-nastaleeq",
+  "editionIdentifiers": [
+    "quran-uthmani",
+    "en.sahih",
+    "ur.jalandhry"
+  ],
+  "editions": [
+    {
+      "number": 49,
+      "name": "سُورَةُ الحُجُرَاتِ",
+      "englishName": "Al-Hujuraat",
+      "englishNameTranslation": "The Inner Apartments",
+      "revelationType": "Medinan",
+      "numberOfAyahs": 18,
+      "ayahs": [
+        {
+          "number": 4613,
+          "text": "یٰۤاَیُّهَا الَّذِیْنَ اٰمَنُوْا لَا تُقَدِّمُوْا بَیْنَ یَدَیِ اللّٰهِ وَرَسُوْلِهٖ وَاتَّقُوا اللّٰهَ ؕ اِنَّ اللّٰهَ سَمِیْعٌ عَلِیْمٌ ۟",
+          "numberInSurah": 1,
+          "juz": 26,
+          "manzil": 6,
+          "page": 515,
+          "ruku": 450,
+          "hizbQuarter": 206,
+          "sajda": false
+        },
+        {
+          "number": 4614,
+          "text": "یٰۤاَیُّهَا الَّذِیْنَ اٰمَنُوْا لَا تَرْفَعُوْۤا اَصْوَاتَكُمْ فَوْقَ صَوْتِ النَّبِیِّ وَلَا تَجْهَرُوْا لَهٗ بِالْقَوْلِ كَجَهْرِ بَعْضِكُمْ لِبَعْضٍ اَنْ تَحْبَطَ اَعْمَالُكُمْ وَاَنْتُمْ لَا تَشْعُرُوْنَ ۟",
+          "numberInSurah": 2,
+          "juz": 26,
+          "manzil": 6,
+          "page": 515,
+          "ruku": 450,
+          "hizbQuarter": 206,
+          "sajda": false
+        },
+        {
+          "number": 4615,
+          "text": "اِنَّ الَّذِیْنَ یَغُضُّوْنَ اَصْوَاتَهُمْ عِنْدَ رَسُوْلِ اللّٰهِ اُولٰٓىِٕكَ الَّذِیْنَ امْتَحَنَ اللّٰهُ قُلُوْبَهُمْ لِلتَّقْوٰی ؕ لَهُمْ مَّغْفِرَةٌ وَّاَجْرٌ عَظِیْمٌ ۟",
+          "numberInSurah": 3,
+          "juz": 26,
+          "manzil": 6,
+          "page": 515,
+          "ruku": 450,
+          "hizbQuarter": 206,
+          "sajda": false
+        },
+        {
+          "number": 4616,
+          "text": "اِنَّ الَّذِیْنَ یُنَادُوْنَكَ مِنْ وَّرَآءِ الْحُجُرٰتِ اَكْثَرُهُمْ لَا یَعْقِلُوْنَ ۟",
+          "numberInSurah": 4,
+          "juz": 26,
+          "manzil": 6,
+          "page": 515,
+          "ruku": 450,
+          "hizbQuarter": 206,
+          "sajda": false
+        },
+        {
+          "number": 4617,
+          "text": "وَلَوْ اَنَّهُمْ صَبَرُوْا حَتّٰی تَخْرُجَ اِلَیْهِمْ لَكَانَ خَیْرًا لَّهُمْ ؕ وَاللّٰهُ غَفُوْرٌ رَّحِیْمٌ ۟",
+          "numberInSurah": 5,
+          "juz": 26,
+          "manzil": 6,
+          "page": 516,
+          "ruku": 450,
+          "hizbQuarter": 206,
+          "sajda": false
+        },
+        {
+          "number": 4618,
+          "text": "یٰۤاَیُّهَا الَّذِیْنَ اٰمَنُوْۤا اِنْ جَآءَكُمْ فَاسِقٌ بِنَبَاٍ فَتَبَیَّنُوْۤا اَنْ تُصِیْبُوْا قَوْمًا بِجَهَالَةٍ فَتُصْبِحُوْا عَلٰی مَا فَعَلْتُمْ نٰدِمِیْنَ ۟",
+          "numberInSurah": 6,
+          "juz": 26,
+          "manzil": 6,
+          "page": 516,
+          "ruku": 450,
+          "hizbQuarter": 206,
+          "sajda": false
+        },
+        {
+          "number": 4619,
+          "text": "وَاعْلَمُوْۤا اَنَّ فِیْكُمْ رَسُوْلَ اللّٰهِ ؕ لَوْ یُطِیْعُكُمْ فِیْ كَثِیْرٍ مِّنَ الْاَمْرِ لَعَنِتُّمْ وَلٰكِنَّ اللّٰهَ حَبَّبَ اِلَیْكُمُ الْاِیْمَانَ وَزَیَّنَهٗ فِیْ قُلُوْبِكُمْ وَكَرَّهَ اِلَیْكُمُ الْكُفْرَ وَالْفُسُوْقَ وَالْعِصْیَانَ ؕ اُولٰٓىِٕكَ هُمُ الرّٰشِدُوْنَ ۟ۙ",
+          "numberInSurah": 7,
+          "juz": 26,
+          "manzil": 6,
+          "page": 516,
+          "ruku": 450,
+          "hizbQuarter": 206,
+          "sajda": false
+        },
+        {
+          "number": 4620,
+          "text": "فَضْلًا مِّنَ اللّٰهِ وَنِعْمَةً ؕ وَاللّٰهُ عَلِیْمٌ حَكِیْمٌ ۟",
+          "numberInSurah": 8,
+          "juz": 26,
+          "manzil": 6,
+          "page": 516,
+          "ruku": 450,
+          "hizbQuarter": 206,
+          "sajda": false
+        },
+        {
+          "number": 4621,
+          "text": "وَاِنْ طَآىِٕفَتٰنِ مِنَ الْمُؤْمِنِیْنَ اقْتَتَلُوْا فَاَصْلِحُوْا بَیْنَهُمَا ۚ فَاِنْ بَغَتْ اِحْدٰىهُمَا عَلَی الْاُخْرٰی فَقَاتِلُوا الَّتِیْ تَبْغِیْ حَتّٰی تَفِیْٓءَ اِلٰۤی اَمْرِ اللّٰهِ ۚ فَاِنْ فَآءَتْ فَاَصْلِحُوْا بَیْنَهُمَا بِالْعَدْلِ وَاَقْسِطُوْا ؕ اِنَّ اللّٰهَ یُحِبُّ الْمُقْسِطِیْنَ ۟",
+          "numberInSurah": 9,
+          "juz": 26,
+          "manzil": 6,
+          "page": 516,
+          "ruku": 450,
+          "hizbQuarter": 206,
+          "sajda": false
+        },
+        {
+          "number": 4622,
+          "text": "اِنَّمَا الْمُؤْمِنُوْنَ اِخْوَةٌ فَاَصْلِحُوْا بَیْنَ اَخَوَیْكُمْ وَاتَّقُوا اللّٰهَ لَعَلَّكُمْ تُرْحَمُوْنَ ۟۠",
+          "numberInSurah": 10,
+          "juz": 26,
+          "manzil": 6,
+          "page": 516,
+          "ruku": 450,
+          "hizbQuarter": 206,
+          "sajda": false
+        },
+        {
+          "number": 4623,
+          "text": "یٰۤاَیُّهَا الَّذِیْنَ اٰمَنُوْا لَا یَسْخَرْ قَوْمٌ مِّنْ قَوْمٍ عَسٰۤی اَنْ یَّكُوْنُوْا خَیْرًا مِّنْهُمْ وَلَا نِسَآءٌ مِّنْ نِّسَآءٍ عَسٰۤی اَنْ یَّكُنَّ خَیْرًا مِّنْهُنَّ ۚ وَلَا تَلْمِزُوْۤا اَنْفُسَكُمْ وَلَا تَنَابَزُوْا بِالْاَلْقَابِ ؕ بِئْسَ الِاسْمُ الْفُسُوْقُ بَعْدَ الْاِیْمَانِ ۚ وَمَنْ لَّمْ یَتُبْ فَاُولٰٓىِٕكَ هُمُ الظّٰلِمُوْنَ ۟",
+          "numberInSurah": 11,
+          "juz": 26,
+          "manzil": 6,
+          "page": 516,
+          "ruku": 451,
+          "hizbQuarter": 206,
+          "sajda": false
+        },
+        {
+          "number": 4624,
+          "text": "یٰۤاَیُّهَا الَّذِیْنَ اٰمَنُوا اجْتَنِبُوْا كَثِیْرًا مِّنَ الظَّنِّ ؗ اِنَّ بَعْضَ الظَّنِّ اِثْمٌ وَّلَا تَجَسَّسُوْا وَلَا یَغْتَبْ بَّعْضُكُمْ بَعْضًا ؕ اَیُحِبُّ اَحَدُكُمْ اَنْ یَّاْكُلَ لَحْمَ اَخِیْهِ مَیْتًا فَكَرِهْتُمُوْهُ ؕ وَاتَّقُوا اللّٰهَ ؕ اِنَّ اللّٰهَ تَوَّابٌ رَّحِیْمٌ ۟",
+          "numberInSurah": 12,
+          "juz": 26,
+          "manzil": 6,
+          "page": 517,
+          "ruku": 451,
+          "hizbQuarter": 206,
+          "sajda": false
+        },
+        {
+          "number": 4625,
+          "text": "یٰۤاَیُّهَا النَّاسُ اِنَّا خَلَقْنٰكُمْ مِّنْ ذَكَرٍ وَّاُ وَجَعَلْنٰكُمْ شُعُوْبًا وَّقَبَآىِٕلَ لِتَعَارَفُوْا ؕ اِنَّ اَكْرَمَكُمْ عِنْدَ اللّٰهِ اَتْقٰىكُمْ ؕ اِنَّ اللّٰهَ عَلِیْمٌ خَبِیْرٌ ۟",
+          "numberInSurah": 13,
+          "juz": 26,
+          "manzil": 6,
+          "page": 517,
+          "ruku": 451,
+          "hizbQuarter": 206,
+          "sajda": false
+        },
+        {
+          "number": 4626,
+          "text": "قَالَتِ الْاَعْرَابُ اٰمَنَّا ؕ قُلْ لَّمْ تُؤْمِنُوْا وَلٰكِنْ قُوْلُوْۤا اَسْلَمْنَا وَلَمَّا یَدْخُلِ الْاِیْمَانُ فِیْ قُلُوْبِكُمْ ؕ وَاِنْ تُطِیْعُوا اللّٰهَ وَرَسُوْلَهٗ لَا یَلِتْكُمْ مِّنْ اَعْمَالِكُمْ شَیْـًٔا ؕ اِنَّ اللّٰهَ غَفُوْرٌ رَّحِیْمٌ ۟",
+          "numberInSurah": 14,
+          "juz": 26,
+          "manzil": 6,
+          "page": 517,
+          "ruku": 451,
+          "hizbQuarter": 207,
+          "sajda": false
+        },
+        {
+          "number": 4627,
+          "text": "اِنَّمَا الْمُؤْمِنُوْنَ الَّذِیْنَ اٰمَنُوْا بِاللّٰهِ وَرَسُوْلِهٖ ثُمَّ لَمْ یَرْتَابُوْا وَجٰهَدُوْا بِاَمْوَالِهِمْ وَاَنْفُسِهِمْ فِیْ سَبِیْلِ اللّٰهِ ؕ اُولٰٓىِٕكَ هُمُ الصّٰدِقُوْنَ ۟",
+          "numberInSurah": 15,
+          "juz": 26,
+          "manzil": 6,
+          "page": 517,
+          "ruku": 451,
+          "hizbQuarter": 207,
+          "sajda": false
+        },
+        {
+          "number": 4628,
+          "text": "قُلْ اَتُعَلِّمُوْنَ اللّٰهَ بِدِیْنِكُمْ ؕ وَاللّٰهُ یَعْلَمُ مَا فِی السَّمٰوٰتِ وَمَا فِی الْاَرْضِ ؕ وَاللّٰهُ بِكُلِّ شَیْءٍ عَلِیْمٌ ۟",
+          "numberInSurah": 16,
+          "juz": 26,
+          "manzil": 6,
+          "page": 517,
+          "ruku": 451,
+          "hizbQuarter": 207,
+          "sajda": false
+        },
+        {
+          "number": 4629,
+          "text": "یَمُنُّوْنَ عَلَیْكَ اَنْ اَسْلَمُوْا ؕ قُلْ لَّا تَمُنُّوْا عَلَیَّ اِسْلَامَكُمْ ۚ بَلِ اللّٰهُ یَمُنُّ عَلَیْكُمْ اَنْ هَدٰىكُمْ لِلْاِیْمَانِ اِنْ كُنْتُمْ صٰدِقِیْنَ ۟",
+          "numberInSurah": 17,
+          "juz": 26,
+          "manzil": 6,
+          "page": 517,
+          "ruku": 451,
+          "hizbQuarter": 207,
+          "sajda": false
+        },
+        {
+          "number": 4630,
+          "text": "اِنَّ اللّٰهَ یَعْلَمُ غَیْبَ السَّمٰوٰتِ وَالْاَرْضِ ؕ وَاللّٰهُ بَصِیْرٌ بِمَا تَعْمَلُوْنَ ۟۠",
+          "numberInSurah": 18,
+          "juz": 26,
+          "manzil": 6,
+          "page": 517,
+          "ruku": 451,
+          "hizbQuarter": 207,
+          "sajda": false
+        }
+      ],
+      "edition": {
+        "identifier": "quran-uthmani",
+        "language": "ar",
+        "name": "القرآن الكريم برسم العثماني (uthmani)",
+        "englishName": "Uthmani",
+        "format": "text",
+        "type": "quran",
+        "direction": "rtl"
+      },
+      "scriptIdentifier": "quran-indopak-nastaleeq"
+    },
+    {
+      "number": 49,
+      "name": "سُورَةُ الحُجُرَاتِ",
+      "englishName": "Al-Hujuraat",
+      "englishNameTranslation": "The Inner Apartments",
+      "revelationType": "Medinan",
+      "numberOfAyahs": 18,
+      "ayahs": [
+        {
+          "number": 4613,
+          "text": "O you who have believed, do not put [yourselves] before Allah and His Messenger but fear Allah. Indeed, Allah is Hearing and Knowing.",
+          "numberInSurah": 1,
+          "juz": 26,
+          "manzil": 6,
+          "page": 515,
+          "ruku": 450,
+          "hizbQuarter": 206,
+          "sajda": false
+        },
+        {
+          "number": 4614,
+          "text": "O you who have believed, do not raise your voices above the voice of the Prophet or be loud to him in speech like the loudness of some of you to others, lest your deeds become worthless while you perceive not.",
+          "numberInSurah": 2,
+          "juz": 26,
+          "manzil": 6,
+          "page": 515,
+          "ruku": 450,
+          "hizbQuarter": 206,
+          "sajda": false
+        },
+        {
+          "number": 4615,
+          "text": "Indeed, those who lower their voices before the Messenger of Allah - they are the ones whose hearts Allah has tested for righteousness. For them is forgiveness and great reward.",
+          "numberInSurah": 3,
+          "juz": 26,
+          "manzil": 6,
+          "page": 515,
+          "ruku": 450,
+          "hizbQuarter": 206,
+          "sajda": false
+        },
+        {
+          "number": 4616,
+          "text": "Indeed, those who call you, [O Muhammad], from behind the chambers - most of them do not use reason.",
+          "numberInSurah": 4,
+          "juz": 26,
+          "manzil": 6,
+          "page": 515,
+          "ruku": 450,
+          "hizbQuarter": 206,
+          "sajda": false
+        },
+        {
+          "number": 4617,
+          "text": "And if they had been patient until you [could] come out to them, it would have been better for them. But Allah is Forgiving and Merciful.",
+          "numberInSurah": 5,
+          "juz": 26,
+          "manzil": 6,
+          "page": 516,
+          "ruku": 450,
+          "hizbQuarter": 206,
+          "sajda": false
+        },
+        {
+          "number": 4618,
+          "text": "O you who have believed, if there comes to you a disobedient one with information, investigate, lest you harm a people out of ignorance and become, over what you have done, regretful.",
+          "numberInSurah": 6,
+          "juz": 26,
+          "manzil": 6,
+          "page": 516,
+          "ruku": 450,
+          "hizbQuarter": 206,
+          "sajda": false
+        },
+        {
+          "number": 4619,
+          "text": "And know that among you is the Messenger of Allah. If he were to obey you in much of the matter, you would be in difficulty, but Allah has endeared to you the faith and has made it pleasing in your hearts and has made hateful to you disbelief, defiance and disobedience. Those are the [rightly] guided.",
+          "numberInSurah": 7,
+          "juz": 26,
+          "manzil": 6,
+          "page": 516,
+          "ruku": 450,
+          "hizbQuarter": 206,
+          "sajda": false
+        },
+        {
+          "number": 4620,
+          "text": "[It is] as bounty from Allah and favor. And Allah is Knowing and Wise.",
+          "numberInSurah": 8,
+          "juz": 26,
+          "manzil": 6,
+          "page": 516,
+          "ruku": 450,
+          "hizbQuarter": 206,
+          "sajda": false
+        },
+        {
+          "number": 4621,
+          "text": "And if two factions among the believers should fight, then make settlement between the two. But if one of them oppresses the other, then fight against the one that oppresses until it returns to the ordinance of Allah. And if it returns, then make settlement between them in justice and act justly. Indeed, Allah loves those who act justly.",
+          "numberInSurah": 9,
+          "juz": 26,
+          "manzil": 6,
+          "page": 516,
+          "ruku": 450,
+          "hizbQuarter": 206,
+          "sajda": false
+        },
+        {
+          "number": 4622,
+          "text": "The believers are but brothers, so make settlement between your brothers. And fear Allah that you may receive mercy.",
+          "numberInSurah": 10,
+          "juz": 26,
+          "manzil": 6,
+          "page": 516,
+          "ruku": 450,
+          "hizbQuarter": 206,
+          "sajda": false
+        },
+        {
+          "number": 4623,
+          "text": "O you who have believed, let not a people ridicule [another] people; perhaps they may be better than them; nor let women ridicule [other] women; perhaps they may be better than them. And do not insult one another and do not call each other by [offensive] nicknames. Wretched is the name of disobedience after [one's] faith. And whoever does not repent - then it is those who are the wrongdoers.",
+          "numberInSurah": 11,
+          "juz": 26,
+          "manzil": 6,
+          "page": 516,
+          "ruku": 451,
+          "hizbQuarter": 206,
+          "sajda": false
+        },
+        {
+          "number": 4624,
+          "text": "O you who have believed, avoid much [negative] assumption. Indeed, some assumption is sin. And do not spy or backbite each other. Would one of you like to eat the flesh of his brother when dead? You would detest it. And fear Allah; indeed, Allah is Accepting of repentance and Merciful.",
+          "numberInSurah": 12,
+          "juz": 26,
+          "manzil": 6,
+          "page": 517,
+          "ruku": 451,
+          "hizbQuarter": 206,
+          "sajda": false
+        },
+        {
+          "number": 4625,
+          "text": "O mankind, indeed We have created you from male and female and made you peoples and tribes that you may know one another. Indeed, the most noble of you in the sight of Allah is the most righteous of you. Indeed, Allah is Knowing and Acquainted.",
+          "numberInSurah": 13,
+          "juz": 26,
+          "manzil": 6,
+          "page": 517,
+          "ruku": 451,
+          "hizbQuarter": 206,
+          "sajda": false
+        },
+        {
+          "number": 4626,
+          "text": "The bedouins say, \"We have believed.\" Say, \"You have not [yet] believed; but say [instead], 'We have submitted,' for faith has not yet entered your hearts. And if you obey Allah and His Messenger, He will not deprive you from your deeds of anything. Indeed, Allah is Forgiving and Merciful.\"",
+          "numberInSurah": 14,
+          "juz": 26,
+          "manzil": 6,
+          "page": 517,
+          "ruku": 451,
+          "hizbQuarter": 207,
+          "sajda": false
+        },
+        {
+          "number": 4627,
+          "text": "The believers are only the ones who have believed in Allah and His Messenger and then doubt not but strive with their properties and their lives in the cause of Allah. It is those who are the truthful.",
+          "numberInSurah": 15,
+          "juz": 26,
+          "manzil": 6,
+          "page": 517,
+          "ruku": 451,
+          "hizbQuarter": 207,
+          "sajda": false
+        },
+        {
+          "number": 4628,
+          "text": "Say, \"Would you acquaint Allah with your religion while Allah knows whatever is in the heavens and whatever is on the earth, and Allah is Knowing of all things?\"",
+          "numberInSurah": 16,
+          "juz": 26,
+          "manzil": 6,
+          "page": 517,
+          "ruku": 451,
+          "hizbQuarter": 207,
+          "sajda": false
+        },
+        {
+          "number": 4629,
+          "text": "They consider it a favor to you that they have accepted Islam. Say, \"Do not consider your Islam a favor to me. Rather, Allah has conferred favor upon you that He has guided you to the faith, if you should be truthful.\"",
+          "numberInSurah": 17,
+          "juz": 26,
+          "manzil": 6,
+          "page": 517,
+          "ruku": 451,
+          "hizbQuarter": 207,
+          "sajda": false
+        },
+        {
+          "number": 4630,
+          "text": "Indeed, Allah knows the unseen [aspects] of the heavens and the earth. And Allah is Seeing of what you do.",
+          "numberInSurah": 18,
+          "juz": 26,
+          "manzil": 6,
+          "page": 517,
+          "ruku": 451,
+          "hizbQuarter": 207,
+          "sajda": false
+        }
+      ],
+      "edition": {
+        "identifier": "en.sahih",
+        "language": "en",
+        "name": "Saheeh International",
+        "englishName": "Saheeh International",
+        "format": "text",
+        "type": "translation",
+        "direction": "ltr"
+      }
+    },
+    {
+      "number": 49,
+      "name": "سُورَةُ الحُجُرَاتِ",
+      "englishName": "Al-Hujuraat",
+      "englishNameTranslation": "The Inner Apartments",
+      "revelationType": "Medinan",
+      "numberOfAyahs": 18,
+      "ayahs": [
+        {
+          "number": 4613,
+          "text": "مومنو! (کسی بات کے جواب میں) خدا اور اس کے رسول سے پہلے نہ بول اٹھا کرو اور خدا سے ڈرتے رہو۔ بےشک خدا سنتا جانتا ہے",
+          "numberInSurah": 1,
+          "juz": 26,
+          "manzil": 6,
+          "page": 515,
+          "ruku": 450,
+          "hizbQuarter": 206,
+          "sajda": false
+        },
+        {
+          "number": 4614,
+          "text": "اے اہل ایمان! اپنی آوازیں پیغمبر کی آواز سے اونچی نہ کرو اور جس طرح آپس میں ایک دوسرے سے زور سے بولتے ہو (اس طرح) ان کے روبرو زور سے نہ بولا کرو (ایسا نہ ہو) کہ تمہارے اعمال ضائع ہوجائیں اور تم کو خبر بھی نہ ہو",
+          "numberInSurah": 2,
+          "juz": 26,
+          "manzil": 6,
+          "page": 515,
+          "ruku": 450,
+          "hizbQuarter": 206,
+          "sajda": false
+        },
+        {
+          "number": 4615,
+          "text": "جو لوگ پیغمبر خدا کے سامنے دبی آواز سے بولتے ہیں خدا نے ان کے دل تقویٰ کے لئے آزما لئے ہیں۔ ان کے لئے بخشش اور اجر عظیم ہے",
+          "numberInSurah": 3,
+          "juz": 26,
+          "manzil": 6,
+          "page": 515,
+          "ruku": 450,
+          "hizbQuarter": 206,
+          "sajda": false
+        },
+        {
+          "number": 4616,
+          "text": "جو لوگ تم کو حجروں کے باہر سے آواز دیتے ہیں ان میں اکثر بےعقل ہیں",
+          "numberInSurah": 4,
+          "juz": 26,
+          "manzil": 6,
+          "page": 515,
+          "ruku": 450,
+          "hizbQuarter": 206,
+          "sajda": false
+        },
+        {
+          "number": 4617,
+          "text": "اور اگر وہ صبر کئے رہتے یہاں تک کہ تم خود نکل کر ان کے پاس آتے تو یہ ان کے لئے بہتر تھا۔ اور خدا تو بخشنے والا مہربان ہے",
+          "numberInSurah": 5,
+          "juz": 26,
+          "manzil": 6,
+          "page": 516,
+          "ruku": 450,
+          "hizbQuarter": 206,
+          "sajda": false
+        },
+        {
+          "number": 4618,
+          "text": "مومنو! اگر کوئی بدکردار تمہارے پاس کوئی خبر لے کر آئے تو خوب تحقیق کرلیا کرو (مبادا) کہ کسی قوم کو نادانی سے نقصان پہنچا دو۔ پھر تم کو اپنے کئے پر نادم ہونا پڑے",
+          "numberInSurah": 6,
+          "juz": 26,
+          "manzil": 6,
+          "page": 516,
+          "ruku": 450,
+          "hizbQuarter": 206,
+          "sajda": false
+        },
+        {
+          "number": 4619,
+          "text": "اور جان رکھو کہ تم میں خدا کے پیغمبرﷺ ہیں۔ اگر بہت سی باتوں میں وہ تمہارا کہا مان لیا کریں تو تم مشکل میں پڑ جاؤ لیکن خدا نے تم کو ایمان عزیز بنا دیا اور اس کو تمہارے دلوں میں سجا دیا اور کفر اور گناہ اور نافرمانی سے تم کو بیزار کردیا۔ یہی لوگ راہ ہدایت پر ہیں",
+          "numberInSurah": 7,
+          "juz": 26,
+          "manzil": 6,
+          "page": 516,
+          "ruku": 450,
+          "hizbQuarter": 206,
+          "sajda": false
+        },
+        {
+          "number": 4620,
+          "text": "(یعنی) خدا کے فضل اور احسان سے۔ اور خدا جاننے والا (اور) حکمت والا ہے",
+          "numberInSurah": 8,
+          "juz": 26,
+          "manzil": 6,
+          "page": 516,
+          "ruku": 450,
+          "hizbQuarter": 206,
+          "sajda": false
+        },
+        {
+          "number": 4621,
+          "text": "اور اگر مومنوں میں سے کوئی دو فریق آپس میں لڑ پڑیں تو ان میں صلح کرا دو۔ اور اگر ایک فریق دوسرے پر زیادتی کرے تو زیادتی کرنے والے سے لڑو یہاں تک کہ وہ خدا کے حکم کی طرف رجوع لائے۔ پس جب وہ رجوع لائے تو وہ دونوں فریق میں مساوات کے ساتھ صلح کرا دو اور انصاف سے کام لو۔ کہ خدا انصاف کرنے والوں کو پسند کرتا ہے",
+          "numberInSurah": 9,
+          "juz": 26,
+          "manzil": 6,
+          "page": 516,
+          "ruku": 450,
+          "hizbQuarter": 206,
+          "sajda": false
+        },
+        {
+          "number": 4622,
+          "text": "مومن تو آپس میں بھائی بھائی ہیں۔ تو اپنے دو بھائیوں میں صلح کرادیا کرو۔ اور خدا سے ڈرتے رہو تاکہ تم پر رحمت کی جائے",
+          "numberInSurah": 10,
+          "juz": 26,
+          "manzil": 6,
+          "page": 516,
+          "ruku": 450,
+          "hizbQuarter": 206,
+          "sajda": false
+        },
+        {
+          "number": 4623,
+          "text": "مومنو! کوئی قوم کسی قوم سے تمسخر نہ کرے ممکن ہے کہ وہ لوگ ان سے بہتر ہوں اور نہ عورتیں عورتوں سے (تمسخر کریں) ممکن ہے کہ وہ ان سے اچھی ہوں۔ اور اپنے (مومن بھائی) کو عیب نہ لگاؤ اور نہ ایک دوسرے کا برا نام رکھو۔ ایمان لانے کے بعد برا نام (رکھنا) گناہ ہے۔ اور جو توبہ نہ کریں وہ ظالم ہیں",
+          "numberInSurah": 11,
+          "juz": 26,
+          "manzil": 6,
+          "page": 516,
+          "ruku": 451,
+          "hizbQuarter": 206,
+          "sajda": false
+        },
+        {
+          "number": 4624,
+          "text": "اے اہل ایمان! بہت گمان کرنے سے احتراز کرو کہ بعض گمان گناہ ہیں۔ اور ایک دوسرے کے حال کا تجسس نہ کیا کرو اور نہ کوئی کسی کی غیبت کرے۔ کیا تم میں سے کوئی اس بات کو پسند کرے گا کہ اپنے مرے ہوئے بھائی کا گوشت کھائے؟ اس سے تو تم ضرور نفرت کرو گے۔ (تو غیبت نہ کرو) اور خدا کا ڈر رکھو بےشک خدا توبہ قبول کرنے والا مہربان ہے",
+          "numberInSurah": 12,
+          "juz": 26,
+          "manzil": 6,
+          "page": 517,
+          "ruku": 451,
+          "hizbQuarter": 206,
+          "sajda": false
+        },
+        {
+          "number": 4625,
+          "text": "لوگو! ہم نے تم کو ایک مرد اور ایک عورت سے پیدا کیا اور تمہاری قومیں اور قبیلے بنائے۔ تاکہ ایک دوسرے کو شناخت کرو۔ اور خدا کے نزدیک تم میں زیادہ عزت والا وہ ہے جو زیادہ پرہیزگار ہے۔ بےشک خدا سب کچھ جاننے والا (اور) سب سے خبردار ہے",
+          "numberInSurah": 13,
+          "juz": 26,
+          "manzil": 6,
+          "page": 517,
+          "ruku": 451,
+          "hizbQuarter": 206,
+          "sajda": false
+        },
+        {
+          "number": 4626,
+          "text": "دیہاتی کہتے ہیں کہ ہم ایمان لے آئے۔ کہہ دو کہ تم ایمان نہیں لائے (بلکہ یوں) کہو کہ ہم اسلام لائے ہیں اور ایمان تو ہنوز تمہارے دلوں میں داخل ہی نہیں ہوا۔ اور تم خدا اور اس کے رسول کی فرمانبرداری کرو گے تو خدا تمہارے اعمال سے کچھ کم نہیں کرے گا۔ بےشک خدا بخشنے والا مہربان ہے",
+          "numberInSurah": 14,
+          "juz": 26,
+          "manzil": 6,
+          "page": 517,
+          "ruku": 451,
+          "hizbQuarter": 207,
+          "sajda": false
+        },
+        {
+          "number": 4627,
+          "text": "مومن تو وہ ہیں جو خدا اور اس کے رسول پر ایمان لائے پھر شک میں نہ پڑے اور خدا کی راہ میں مال اور جان سے لڑے۔ یہی لوگ (ایمان کے) سچے ہیں",
+          "numberInSurah": 15,
+          "juz": 26,
+          "manzil": 6,
+          "page": 517,
+          "ruku": 451,
+          "hizbQuarter": 207,
+          "sajda": false
+        },
+        {
+          "number": 4628,
+          "text": "ان سے کہو کیا تم خدا کو اپنی دینداری جتلاتے ہو۔ اور خدا تو آسمانوں اور زمین کی سب چیزوں سے واقف ہے۔ اور خدا ہر شے کو جانتا ہے",
+          "numberInSurah": 16,
+          "juz": 26,
+          "manzil": 6,
+          "page": 517,
+          "ruku": 451,
+          "hizbQuarter": 207,
+          "sajda": false
+        },
+        {
+          "number": 4629,
+          "text": "یہ لوگ تم پر احسان رکھتے ہیں کہ مسلمان ہوگئے ہیں۔ کہہ دو کہ اپنے مسلمان ہونے کا مجھ پر احسان نہ رکھو۔ بلکہ خدا تم پر احسان رکھتا ہے کہ اس نے تمہیں ایمان کا رستہ دکھایا بشرطیکہ تم سچے (مسلمان) ہو",
+          "numberInSurah": 17,
+          "juz": 26,
+          "manzil": 6,
+          "page": 517,
+          "ruku": 451,
+          "hizbQuarter": 207,
+          "sajda": false
+        },
+        {
+          "number": 4630,
+          "text": "بےشک خدا آسمانوں اور زمین کی پوشیدہ باتوں کو جانتا ہے اور جو کچھ تم کرتے ہو اسے دیکھتا ہے",
+          "numberInSurah": 18,
+          "juz": 26,
+          "manzil": 6,
+          "page": 517,
+          "ruku": 451,
+          "hizbQuarter": 207,
+          "sajda": false
+        }
+      ],
+      "edition": {
+        "identifier": "ur.jalandhry",
+        "language": "ur",
+        "name": "جالندہری",
+        "englishName": "Fateh Muhammad Jalandhry",
+        "format": "text",
+        "type": "translation",
+        "direction": "rtl"
+      }
+    }
+  ]
+}

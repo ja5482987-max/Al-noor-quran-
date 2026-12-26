@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 1,
+  "surahNumber": 105,
+  "surahName": "Al-Fil",
+  "source": "AlQuran Cloud API",
+  "generatedAt": "2026-12-26T18:21:02.504Z",
+  "scriptIdentifier": "quran-indopak-nastaleeq",
+  "editionIdentifiers": [
+    "quran-uthmani",
+    "en.sahih",
+    "ur.jalandhry"
+  ],
+  "editions": [
+    {
+      "number": 105,
+      "name": "سُورَةُ الفِيلِ",
+      "englishName": "Al-Fil",
+      "englishNameTranslation": "The Elephant",
+      "revelationType": "Meccan",
+      "numberOfAyahs": 5,
+      "ayahs": [
+        {
+          "number": 6189,
+          "text": "اَلَمْ تَرَ كَیْفَ فَعَلَ رَبُّكَ بِاَصْحٰبِ الْفِیْلِ ۟ؕ",
+          "numberInSurah": 1,
+          "juz": 30,
+          "manzil": 7,
+          "page": 601,
+          "ruku": 547,
+          "hizbQuarter": 240,
+          "sajda": false
+        },
+        {
+          "number": 6190,
+          "text": "اَلَمْ یَجْعَلْ كَیْدَهُمْ فِیْ تَضْلِیْلٍ ۟ۙ",
+          "numberInSurah": 2,
+          "juz": 30,
+          "manzil": 7,
+          "page": 601,
+          "ruku": 547,
+          "hizbQuarter": 240,
+          "sajda": false
+        },
+        {
+          "number": 6191,
+          "text": "وَّاَرْسَلَ عَلَیْهِمْ طَیْرًا اَبَابِیْلَ ۟ۙ",
+          "numberInSurah": 3,
+          "juz": 30,
+          "manzil": 7,
+          "page": 601,
+          "ruku": 547,
+          "hizbQuarter": 240,
+          "sajda": false
+        },
+        {
+          "number": 6192,
+          "text": "تَرْمِیْهِمْ بِحِجَارَةٍ مِّنْ سِجِّیْلٍ ۟",
+          "numberInSurah": 4,
+          "juz": 30,
+          "manzil": 7,
+          "page": 601,
+          "ruku": 547,
+          "hizbQuarter": 240,
+          "sajda": false
+        },
+        {
+          "number": 6193,
+          "text": "فَجَعَلَهُمْ كَعَصْفٍ مَّاْكُوْلٍ ۟۠",
+          "numberInSurah": 5,
+          "juz": 30,
+          "manzil": 7,
+          "page": 601,
+          "ruku": 547,
+          "hizbQuarter": 240,
+          "sajda": false
+        }
+      ],
+      "edition": {
+        "identifier": "quran-uthmani",
+        "language": "ar",
+        "name": "القرآن الكريم برسم العثماني (uthmani)",
+        "englishName": "Uthmani",
+        "format": "text",
+        "type": "quran",
+        "direction": "rtl"
+      },
+      "scriptIdentifier": "quran-indopak-nastaleeq"
+    },
+    {
+      "number": 105,
+      "name": "سُورَةُ الفِيلِ",
+      "englishName": "Al-Fil",
+      "englishNameTranslation": "The Elephant",
+      "revelationType": "Meccan",
+      "numberOfAyahs": 5,
+      "ayahs": [
+        {
+          "number": 6189,
+          "text": "Have you not considered, [O Muhammad], how your Lord dealt with the companions of the elephant?",
+          "numberInSurah": 1,
+          "juz": 30,
+          "manzil": 7,
+          "page": 601,
+          "ruku": 547,
+          "hizbQuarter": 240,
+          "sajda": false
+        },
+        {
+          "number": 6190,
+          "text": "Did He not make their plan into misguidance?",
+          "numberInSurah": 2,
+          "juz": 30,
+          "manzil": 7,
+          "page": 601,
+          "ruku": 547,
+          "hizbQuarter": 240,
+          "sajda": false
+        },
+        {
+          "number": 6191,
+          "text": "And He sent against them birds in flocks,",
+          "numberInSurah": 3,
+          "juz": 30,
+          "manzil": 7,
+          "page": 601,
+          "ruku": 547,
+          "hizbQuarter": 240,
+          "sajda": false
+        },
+        {
+          "number": 6192,
+          "text": "Striking them with stones of hard clay,",
+          "numberInSurah": 4,
+          "juz": 30,
+          "manzil": 7,
+          "page": 601,
+          "ruku": 547,
+          "hizbQuarter": 240,
+          "sajda": false
+        },
+        {
+          "number": 6193,
+          "text": "And He made them like eaten straw.",
+          "numberInSurah": 5,
+          "juz": 30,
+          "manzil": 7,
+          "page": 601,
+          "ruku": 547,
+          "hizbQuarter": 240,
+          "sajda": false
+        }
+      ],
+      "edition": {
+        "identifier": "en.sahih",
+        "language": "en",
+        "name": "Saheeh International",
+        "englishName": "Saheeh International",
+        "format": "text",
+        "type": "translation",
+        "direction": "ltr"
+      }
+    },
+    {
+      "number": 105,
+      "name": "سُورَةُ الفِيلِ",
+      "englishName": "Al-Fil",
+      "englishNameTranslation": "The Elephant",
+      "revelationType": "Meccan",
+      "numberOfAyahs": 5,
+      "ayahs": [
+        {
+          "number": 6189,
+          "text": "کیا تم نے نہیں دیکھا کہ تمہارے پروردگار نے ہاتھی والوں کے ساتھ کیا کیا",
+          "numberInSurah": 1,
+          "juz": 30,
+          "manzil": 7,
+          "page": 601,
+          "ruku": 547,
+          "hizbQuarter": 240,
+          "sajda": false
+        },
+        {
+          "number": 6190,
+          "text": "کیا ان کا داؤں غلط نہیں کیا؟ (گیا)",
+          "numberInSurah": 2,
+          "juz": 30,
+          "manzil": 7,
+          "page": 601,
+          "ruku": 547,
+          "hizbQuarter": 240,
+          "sajda": false
+        },
+        {
+          "number": 6191,
+          "text": "اور ان پر جھلڑ کے جھلڑ جانور بھیجے",
+          "numberInSurah": 3,
+          "juz": 30,
+          "manzil": 7,
+          "page": 601,
+          "ruku": 547,
+          "hizbQuarter": 240,
+          "sajda": false
+        },
+        {
+          "number": 6192,
+          "text": "جو ان پر کھنگر کی پتھریاں پھینکتے تھے",
+          "numberInSurah": 4,
+          "juz": 30,
+          "manzil": 7,
+          "page": 601,
+          "ruku": 547,
+          "hizbQuarter": 240,
+          "sajda": false
+        },
+        {
+          "number": 6193,
+          "text": "تو ان کو ایسا کر دیا جیسے کھایا ہوا بھس",
+          "numberInSurah": 5,
+          "juz": 30,
+          "manzil": 7,
+          "page": 601,
+          "ruku": 547,
+          "hizbQuarter": 240,
+          "sajda": false
+        }
+      ],
+      "edition": {
+        "identifier": "ur.jalandhry",
+        "language": "ur",
+        "name": "جالندہری",
+        "englishName": "Fateh Muhammad Jalandhry",
+        "format": "text",
+        "type": "translation",
+        "direction": "rtl"
+      }
+    }
+  ]
+}

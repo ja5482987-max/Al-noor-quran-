@@ -1,0 +1,469 @@
+{
+  "schemaVersion": 1,
+  "surahNumber": 66,
+  "surahName": "At-Tahrim",
+  "source": "AlQuran Cloud API",
+  "generatedAt": "2026-12-26T18:20:32.583Z",
+  "scriptIdentifier": "quran-indopak-nastaleeq",
+  "editionIdentifiers": [
+    "quran-uthmani",
+    "en.sahih",
+    "ur.jalandhry"
+  ],
+  "editions": [
+    {
+      "number": 66,
+      "name": "سُورَةُ التَّحۡرِيمِ",
+      "englishName": "At-Tahrim",
+      "englishNameTranslation": "The Prohibition",
+      "revelationType": "Medinan",
+      "numberOfAyahs": 12,
+      "ayahs": [
+        {
+          "number": 5230,
+          "text": "یٰۤاَیُّهَا النَّبِیُّ لِمَ تُحَرِّمُ مَاۤ اَحَلَّ اللّٰهُ لَكَ ۚ تَبْتَغِیْ مَرْضَاتَ اَزْوَاجِكَ ؕ وَاللّٰهُ غَفُوْرٌ رَّحِیْمٌ ۟",
+          "numberInSurah": 1,
+          "juz": 28,
+          "manzil": 7,
+          "page": 560,
+          "ruku": 494,
+          "hizbQuarter": 224,
+          "sajda": false
+        },
+        {
+          "number": 5231,
+          "text": "قَدْ فَرَضَ اللّٰهُ لَكُمْ تَحِلَّةَ اَیْمَانِكُمْ ۚ وَاللّٰهُ مَوْلٰىكُمْ ۚ وَهُوَ الْعَلِیْمُ الْحَكِیْمُ ۟",
+          "numberInSurah": 2,
+          "juz": 28,
+          "manzil": 7,
+          "page": 560,
+          "ruku": 494,
+          "hizbQuarter": 224,
+          "sajda": false
+        },
+        {
+          "number": 5232,
+          "text": "وَاِذْ اَسَرَّ النَّبِیُّ اِلٰی بَعْضِ اَزْوَاجِهٖ حَدِیْثًا ۚ فَلَمَّا نَبَّاَتْ بِهٖ وَاَظْهَرَهُ اللّٰهُ عَلَیْهِ عَرَّفَ بَعْضَهٗ وَاَعْرَضَ عَنْ بَعْضٍ ۚ فَلَمَّا نَبَّاَهَا بِهٖ قَالَتْ مَنْ اَنْۢبَاَكَ هٰذَا ؕ قَالَ نَبَّاَنِیَ الْعَلِیْمُ الْخَبِیْرُ ۟",
+          "numberInSurah": 3,
+          "juz": 28,
+          "manzil": 7,
+          "page": 560,
+          "ruku": 494,
+          "hizbQuarter": 224,
+          "sajda": false
+        },
+        {
+          "number": 5233,
+          "text": "اِنْ تَتُوْبَاۤ اِلَی اللّٰهِ فَقَدْ صَغَتْ قُلُوْبُكُمَا ۚ وَاِنْ تَظٰهَرَا عَلَیْهِ فَاِنَّ اللّٰهَ هُوَ مَوْلٰىهُ وَجِبْرِیْلُ وَصَالِحُ الْمُؤْمِنِیْنَ ۚ وَالْمَلٰٓىِٕكَةُ بَعْدَ ذٰلِكَ ظَهِیْرٌ ۟",
+          "numberInSurah": 4,
+          "juz": 28,
+          "manzil": 7,
+          "page": 560,
+          "ruku": 494,
+          "hizbQuarter": 224,
+          "sajda": false
+        },
+        {
+          "number": 5234,
+          "text": "عَسٰی رَبُّهٗۤ اِنْ طَلَّقَكُنَّ اَنْ یُّبْدِلَهٗۤ اَزْوَاجًا خَیْرًا مِّنْكُنَّ مُسْلِمٰتٍ مُّؤْمِنٰتٍ قٰنِتٰتٍ تٰٓىِٕبٰتٍ عٰبِدٰتٍ سٰٓىِٕحٰتٍ ثَیِّبٰتٍ وَّاَبْكَارًا ۟",
+          "numberInSurah": 5,
+          "juz": 28,
+          "manzil": 7,
+          "page": 560,
+          "ruku": 494,
+          "hizbQuarter": 224,
+          "sajda": false
+        },
+        {
+          "number": 5235,
+          "text": "یٰۤاَیُّهَا الَّذِیْنَ اٰمَنُوْا قُوْۤا اَنْفُسَكُمْ وَاَهْلِیْكُمْ نَارًا وَّقُوْدُهَا النَّاسُ وَالْحِجَارَةُ عَلَیْهَا مَلٰٓىِٕكَةٌ غِلَاظٌ شِدَادٌ لَّا یَعْصُوْنَ اللّٰهَ مَاۤ اَمَرَهُمْ وَیَفْعَلُوْنَ مَا یُؤْمَرُوْنَ ۟",
+          "numberInSurah": 6,
+          "juz": 28,
+          "manzil": 7,
+          "page": 560,
+          "ruku": 494,
+          "hizbQuarter": 224,
+          "sajda": false
+        },
+        {
+          "number": 5236,
+          "text": "یٰۤاَیُّهَا الَّذِیْنَ كَفَرُوْا لَا تَعْتَذِرُوا الْیَوْمَ ؕ اِنَّمَا تُجْزَوْنَ مَا كُنْتُمْ تَعْمَلُوْنَ ۟۠",
+          "numberInSurah": 7,
+          "juz": 28,
+          "manzil": 7,
+          "page": 560,
+          "ruku": 494,
+          "hizbQuarter": 224,
+          "sajda": false
+        },
+        {
+          "number": 5237,
+          "text": "یٰۤاَیُّهَا الَّذِیْنَ اٰمَنُوْا تُوْبُوْۤا اِلَی اللّٰهِ تَوْبَةً نَّصُوْحًا ؕ عَسٰی رَبُّكُمْ اَنْ یُّكَفِّرَ عَنْكُمْ سَیِّاٰتِكُمْ وَیُدْخِلَكُمْ جَنّٰتٍ تَجْرِیْ مِنْ تَحْتِهَا الْاَنْهٰرُ ۙ یَوْمَ لَا یُخْزِی اللّٰهُ النَّبِیَّ وَالَّذِیْنَ اٰمَنُوْا مَعَهٗ ۚ نُوْرُهُمْ یَسْعٰی بَیْنَ اَیْدِیْهِمْ وَبِاَیْمَانِهِمْ یَقُوْلُوْنَ رَبَّنَاۤ اَتْمِمْ لَنَا نُوْرَنَا وَاغْفِرْ لَنَا ۚ اِنَّكَ عَلٰی كُلِّ شَیْءٍ قَدِیْرٌ ۟",
+          "numberInSurah": 8,
+          "juz": 28,
+          "manzil": 7,
+          "page": 561,
+          "ruku": 495,
+          "hizbQuarter": 224,
+          "sajda": false
+        },
+        {
+          "number": 5238,
+          "text": "یٰۤاَیُّهَا النَّبِیُّ جَاهِدِ الْكُفَّارَ وَالْمُنٰفِقِیْنَ وَاغْلُظْ عَلَیْهِمْ ؕ وَمَاْوٰىهُمْ جَهَنَّمُ ؕ وَبِئْسَ الْمَصِیْرُ ۟",
+          "numberInSurah": 9,
+          "juz": 28,
+          "manzil": 7,
+          "page": 561,
+          "ruku": 495,
+          "hizbQuarter": 224,
+          "sajda": false
+        },
+        {
+          "number": 5239,
+          "text": "ضَرَبَ اللّٰهُ مَثَلًا لِّلَّذِیْنَ كَفَرُوا امْرَاَتَ نُوْحٍ وَّامْرَاَتَ لُوْطٍ ؕ كَانَتَا تَحْتَ عَبْدَیْنِ مِنْ عِبَادِنَا صَالِحَیْنِ فَخَانَتٰهُمَا فَلَمْ یُغْنِیَا عَنْهُمَا مِنَ اللّٰهِ شَیْـًٔا وَّقِیْلَ ادْخُلَا النَّارَ مَعَ الدّٰخِلِیْنَ ۟",
+          "numberInSurah": 10,
+          "juz": 28,
+          "manzil": 7,
+          "page": 561,
+          "ruku": 495,
+          "hizbQuarter": 224,
+          "sajda": false
+        },
+        {
+          "number": 5240,
+          "text": "وَضَرَبَ اللّٰهُ مَثَلًا لِّلَّذِیْنَ اٰمَنُوا امْرَاَتَ فِرْعَوْنَ ۘ اِذْ قَالَتْ رَبِّ ابْنِ لِیْ عِنْدَكَ بَیْتًا فِی الْجَنَّةِ وَنَجِّنِیْ مِنْ فِرْعَوْنَ وَعَمَلِهٖ وَنَجِّنِیْ مِنَ الْقَوْمِ الظّٰلِمِیْنَ ۟ۙ",
+          "numberInSurah": 11,
+          "juz": 28,
+          "manzil": 7,
+          "page": 561,
+          "ruku": 495,
+          "hizbQuarter": 224,
+          "sajda": false
+        },
+        {
+          "number": 5241,
+          "text": "وَمَرْیَمَ ابْنَتَ عِمْرٰنَ الَّتِیْۤ اَحْصَنَتْ فَرْجَهَا فَنَفَخْنَا فِیْهِ مِنْ رُّوْحِنَا وَصَدَّقَتْ بِكَلِمٰتِ رَبِّهَا وَكُتُبِهٖ وَكَانَتْ مِنَ الْقٰنِتِیْنَ ۟۠",
+          "numberInSurah": 12,
+          "juz": 28,
+          "manzil": 7,
+          "page": 561,
+          "ruku": 495,
+          "hizbQuarter": 224,
+          "sajda": false
+        }
+      ],
+      "edition": {
+        "identifier": "quran-uthmani",
+        "language": "ar",
+        "name": "القرآن الكريم برسم العثماني (uthmani)",
+        "englishName": "Uthmani",
+        "format": "text",
+        "type": "quran",
+        "direction": "rtl"
+      },
+      "scriptIdentifier": "quran-indopak-nastaleeq"
+    },
+    {
+      "number": 66,
+      "name": "سُورَةُ التَّحۡرِيمِ",
+      "englishName": "At-Tahrim",
+      "englishNameTranslation": "The Prohibition",
+      "revelationType": "Medinan",
+      "numberOfAyahs": 12,
+      "ayahs": [
+        {
+          "number": 5230,
+          "text": "O Prophet, why do you prohibit [yourself from] what Allah has made lawful for you, seeking the approval of your wives? And Allah is Forgiving and Merciful.",
+          "numberInSurah": 1,
+          "juz": 28,
+          "manzil": 7,
+          "page": 560,
+          "ruku": 494,
+          "hizbQuarter": 224,
+          "sajda": false
+        },
+        {
+          "number": 5231,
+          "text": "Allah has already ordained for you [Muslims] the dissolution of your oaths. And Allah is your protector, and He is the Knowing, the Wise.",
+          "numberInSurah": 2,
+          "juz": 28,
+          "manzil": 7,
+          "page": 560,
+          "ruku": 494,
+          "hizbQuarter": 224,
+          "sajda": false
+        },
+        {
+          "number": 5232,
+          "text": "And [remember] when the Prophet confided to one of his wives a statement; and when she informed [another] of it and Allah showed it to him, he made known part of it and ignored a part. And when he informed her about it, she said, \"Who told you this?\" He said, \"I was informed by the Knowing, the Acquainted.\"",
+          "numberInSurah": 3,
+          "juz": 28,
+          "manzil": 7,
+          "page": 560,
+          "ruku": 494,
+          "hizbQuarter": 224,
+          "sajda": false
+        },
+        {
+          "number": 5233,
+          "text": "If you two [wives] repent to Allah, [it is best], for your hearts have deviated. But if you cooperate against him - then indeed Allah is his protector, and Gabriel and the righteous of the believers and the angels, moreover, are [his] assistants.",
+          "numberInSurah": 4,
+          "juz": 28,
+          "manzil": 7,
+          "page": 560,
+          "ruku": 494,
+          "hizbQuarter": 224,
+          "sajda": false
+        },
+        {
+          "number": 5234,
+          "text": "Perhaps his Lord, if he divorced you [all], would substitute for him wives better than you - submitting [to Allah], believing, devoutly obedient, repentant, worshipping, and traveling - [ones] previously married and virgins.",
+          "numberInSurah": 5,
+          "juz": 28,
+          "manzil": 7,
+          "page": 560,
+          "ruku": 494,
+          "hizbQuarter": 224,
+          "sajda": false
+        },
+        {
+          "number": 5235,
+          "text": "O you who have believed, protect yourselves and your families from a Fire whose fuel is people and stones, over which are [appointed] angels, harsh and severe; they do not disobey Allah in what He commands them but do what they are commanded.",
+          "numberInSurah": 6,
+          "juz": 28,
+          "manzil": 7,
+          "page": 560,
+          "ruku": 494,
+          "hizbQuarter": 224,
+          "sajda": false
+        },
+        {
+          "number": 5236,
+          "text": "O you who have disbelieved, make no excuses that Day. You will only be recompensed for what you used to do.",
+          "numberInSurah": 7,
+          "juz": 28,
+          "manzil": 7,
+          "page": 560,
+          "ruku": 494,
+          "hizbQuarter": 224,
+          "sajda": false
+        },
+        {
+          "number": 5237,
+          "text": "O you who have believed, repent to Allah with sincere repentance. Perhaps your Lord will remove from you your misdeeds and admit you into gardens beneath which rivers flow [on] the Day when Allah will not disgrace the Prophet and those who believed with him. Their light will proceed before them and on their right; they will say, \"Our Lord, perfect for us our light and forgive us. Indeed, You are over all things competent.\"",
+          "numberInSurah": 8,
+          "juz": 28,
+          "manzil": 7,
+          "page": 561,
+          "ruku": 495,
+          "hizbQuarter": 224,
+          "sajda": false
+        },
+        {
+          "number": 5238,
+          "text": "O Prophet, strive against the disbelievers and the hypocrites and be harsh upon them. And their refuge is Hell, and wretched is the destination.",
+          "numberInSurah": 9,
+          "juz": 28,
+          "manzil": 7,
+          "page": 561,
+          "ruku": 495,
+          "hizbQuarter": 224,
+          "sajda": false
+        },
+        {
+          "number": 5239,
+          "text": "Allah presents an example of those who disbelieved: the wife of Noah and the wife of Lot. They were under two of Our righteous servants but betrayed them, so those prophets did not avail them from Allah at all, and it was said, \"Enter the Fire with those who enter.\"",
+          "numberInSurah": 10,
+          "juz": 28,
+          "manzil": 7,
+          "page": 561,
+          "ruku": 495,
+          "hizbQuarter": 224,
+          "sajda": false
+        },
+        {
+          "number": 5240,
+          "text": "And Allah presents an example of those who believed: the wife of Pharaoh, when she said, \"My Lord, build for me near You a house in Paradise and save me from Pharaoh and his deeds and save me from the wrongdoing people.\"",
+          "numberInSurah": 11,
+          "juz": 28,
+          "manzil": 7,
+          "page": 561,
+          "ruku": 495,
+          "hizbQuarter": 224,
+          "sajda": false
+        },
+        {
+          "number": 5241,
+          "text": "And [the example of] Mary, the daughter of 'Imran, who guarded her chastity, so We blew into [her garment] through Our angel, and she believed in the words of her Lord and His scriptures and was of the devoutly obedient.",
+          "numberInSurah": 12,
+          "juz": 28,
+          "manzil": 7,
+          "page": 561,
+          "ruku": 495,
+          "hizbQuarter": 224,
+          "sajda": false
+        }
+      ],
+      "edition": {
+        "identifier": "en.sahih",
+        "language": "en",
+        "name": "Saheeh International",
+        "englishName": "Saheeh International",
+        "format": "text",
+        "type": "translation",
+        "direction": "ltr"
+      }
+    },
+    {
+      "number": 66,
+      "name": "سُورَةُ التَّحۡرِيمِ",
+      "englishName": "At-Tahrim",
+      "englishNameTranslation": "The Prohibition",
+      "revelationType": "Medinan",
+      "numberOfAyahs": 12,
+      "ayahs": [
+        {
+          "number": 5230,
+          "text": "اے پیغمبر جو چیز خدا نے تمہارے لئے جائز کی ہے تم اس سے کنارہ کشی کیوں کرتے ہو؟ (کیا اس سے) اپنی بیویوں کی خوشنودی چاہتے ہو؟ اور خدا بخشنے والا مہربان ہے",
+          "numberInSurah": 1,
+          "juz": 28,
+          "manzil": 7,
+          "page": 560,
+          "ruku": 494,
+          "hizbQuarter": 224,
+          "sajda": false
+        },
+        {
+          "number": 5231,
+          "text": "خدا نے تم لوگوں کے لئے تمہاری قسموں کا کفارہ مقرر کردیا ہے۔ اور خدا ہی تمہارا کارساز ہے۔ اور وہ دانا (اور) حکمت والا ہے",
+          "numberInSurah": 2,
+          "juz": 28,
+          "manzil": 7,
+          "page": 560,
+          "ruku": 494,
+          "hizbQuarter": 224,
+          "sajda": false
+        },
+        {
+          "number": 5232,
+          "text": "اور (یاد کرو) جب پیغمبر نے اپنی ایک بی بی سے ایک بھید کی بات کہی تو (اس نے دوسری کو بتا دی) ۔ جب اس نے اس کو افشاء کیا اور خدا نے اس (حال) سے پیغمبر کو آگاہ کردیا تو پیغمبر نے ان (بی بی کو وہ بات) کچھ تو بتائی اور کچھ نہ بتائی۔ تو جب وہ ان کو جتائی تو پوچھنے لگیں کہ آپ کو کس نے بتایا؟ انہوں نے کہا کہ مجھے اس نے بتایا ہے جو جاننے والا خبردار ہے",
+          "numberInSurah": 3,
+          "juz": 28,
+          "manzil": 7,
+          "page": 560,
+          "ruku": 494,
+          "hizbQuarter": 224,
+          "sajda": false
+        },
+        {
+          "number": 5233,
+          "text": "اگر تم دونوں خدا کے آگے توبہ کرو (تو بہتر ہے کیونکہ) تمہارے دل کج ہوگئے ہیں۔ اور اگر پیغمبر (کی ایذا) پر باہم اعانت کرو گی تو خدا اور جبریل اور نیک کردار مسلمان ان کے حامی (اور دوستدار) ہیں۔ اور ان کے علاوہ (اور) فرشتے بھی مددگار ہیں",
+          "numberInSurah": 4,
+          "juz": 28,
+          "manzil": 7,
+          "page": 560,
+          "ruku": 494,
+          "hizbQuarter": 224,
+          "sajda": false
+        },
+        {
+          "number": 5234,
+          "text": "اگر پیغمبر تم کو طلاق دے دیں تو عجب نہیں کہ ان کا پروردگار تمہارے بدلے ان کو تم سے بہتر بیبیاں دے دے۔ مسلمان، صاحب ایمان فرمانبردار توبہ کرنے والیاں عبادت گذار روزہ رکھنے والیاں بن شوہر اور کنواریاں",
+          "numberInSurah": 5,
+          "juz": 28,
+          "manzil": 7,
+          "page": 560,
+          "ruku": 494,
+          "hizbQuarter": 224,
+          "sajda": false
+        },
+        {
+          "number": 5235,
+          "text": "مومنو! اپنے آپ کو اور اپنے اہل عیال کو آتش (جہنم) سے بچاؤ جس کا ایندھن آدمی اور پتھر ہیں اور جس پر تند خو اور سخت مزاج فرشتے (مقرر) ہیں جو ارشاد خدا ان کو فرماتا ہے اس کی نافرمانی نہیں کرتے اور جو حکم ان کو ملتا ہے اسے بجا لاتے ہیں",
+          "numberInSurah": 6,
+          "juz": 28,
+          "manzil": 7,
+          "page": 560,
+          "ruku": 494,
+          "hizbQuarter": 224,
+          "sajda": false
+        },
+        {
+          "number": 5236,
+          "text": "کافرو! آج بہانے مت بناؤ۔ جو عمل تم کیا کرتے ہو ان ہی کا تم کو بدلہ دیا جائے گا",
+          "numberInSurah": 7,
+          "juz": 28,
+          "manzil": 7,
+          "page": 560,
+          "ruku": 494,
+          "hizbQuarter": 224,
+          "sajda": false
+        },
+        {
+          "number": 5237,
+          "text": "مومنو! خدا کے آگے صاف دل سے توبہ کرو۔ امید ہے کہ وہ تمہارے گناہ تم سے دور کر دے گا اور تم کو باغہائے بہشت میں جن کے نیچے نہریں بہہ رہی ہیں داخل کرے گا۔ اس دن پیغمبر کو اور ان لوگوں کو جو ان کے ساتھ ایمان لائے ہیں رسوا نہیں کرے گا (بلکہ) ان کا نور ایمان ان کے آگے اور داہنی طرف (روشنی کرتا ہوا) چل رہا ہوگا۔ اور وہ خدا سے التجا کریں گے کہ اے پروردگار ہمارا نور ہمارے لئے پورا کر اور ہمیں معاف کرنا۔ بےشک خدا ہر چیز پر قادر ہے",
+          "numberInSurah": 8,
+          "juz": 28,
+          "manzil": 7,
+          "page": 561,
+          "ruku": 495,
+          "hizbQuarter": 224,
+          "sajda": false
+        },
+        {
+          "number": 5238,
+          "text": "اے پیغمبر! کافروں اور منافقوں سے لڑو اور ان پر سختی کرو۔ ان کا ٹھکانا دوزخ ہے۔ اور وہ بہت بری جگہ ہے",
+          "numberInSurah": 9,
+          "juz": 28,
+          "manzil": 7,
+          "page": 561,
+          "ruku": 495,
+          "hizbQuarter": 224,
+          "sajda": false
+        },
+        {
+          "number": 5239,
+          "text": "خدا نے کافروں کے لئے نوحؑ کی بیوی اور لوطؑ کی بیوی کی مثال بیان فرمائی ہے۔ دونوں ہمارے دو نیک بندوں کے گھر میں تھیں اور دونوں نے ان کی خیانت کی تو وہ خدا کے مقابلے میں اور ان عورتوں کے کچھ بھی کام نہ آئے اور ان کو حکم دیا گیا کہ اور داخل ہونے والوں کے ساتھ تم بھی دوزخ میں داخل ہو جاؤ",
+          "numberInSurah": 10,
+          "juz": 28,
+          "manzil": 7,
+          "page": 561,
+          "ruku": 495,
+          "hizbQuarter": 224,
+          "sajda": false
+        },
+        {
+          "number": 5240,
+          "text": "اور مومنوں کے لئے (ایک) مثال (تو) فرعون کی بیوی کی بیان فرمائی کہ اس نے خدا سے التجا کی کہ اے میرے پروردگار میرے لئے بہشت میں اپنے پاس ایک گھر بنا اور مجھے فرعون اور اس کے اعمال (زشت مآل) سے نجات بخش اور ظالم لوگوں کے ہاتھ سے مجھ کو مخلصی عطا فرما",
+          "numberInSurah": 11,
+          "juz": 28,
+          "manzil": 7,
+          "page": 561,
+          "ruku": 495,
+          "hizbQuarter": 224,
+          "sajda": false
+        },
+        {
+          "number": 5241,
+          "text": "اور (دوسری) عمران کی بیٹی مریمؑ کی جنہوں نے اپنی شرمگاہ کو محفوظ رکھا تو ہم نے اس میں اپنی روح پھونک دی اور اپنے پروردگار کے کلام اور اس کی کتابوں کو برحق سمجھتی تھیں اور فرمانبرداروں میں سے تھیں",
+          "numberInSurah": 12,
+          "juz": 28,
+          "manzil": 7,
+          "page": 561,
+          "ruku": 495,
+          "hizbQuarter": 224,
+          "sajda": false
+        }
+      ],
+      "edition": {
+        "identifier": "ur.jalandhry",
+        "language": "ur",
+        "name": "جالندہری",
+        "englishName": "Fateh Muhammad Jalandhry",
+        "format": "text",
+        "type": "translation",
+        "direction": "rtl"
+      }
+    }
+  ]
+}

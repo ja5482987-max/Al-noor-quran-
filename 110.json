@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "surahNumber": 110,
+  "surahName": "An-Nasr",
+  "source": "AlQuran Cloud API",
+  "generatedAt": "2026-12-26T18:21:06.293Z",
+  "scriptIdentifier": "quran-indopak-nastaleeq",
+  "editionIdentifiers": [
+    "quran-uthmani",
+    "en.sahih",
+    "ur.jalandhry"
+  ],
+  "editions": [
+    {
+      "number": 110,
+      "name": "سُورَةُ النَّصۡرِ",
+      "englishName": "An-Nasr",
+      "englishNameTranslation": "Divine Support",
+      "revelationType": "Medinan",
+      "numberOfAyahs": 3,
+      "ayahs": [
+        {
+          "number": 6214,
+          "text": "اِذَا جَآءَ نَصْرُ اللّٰهِ وَالْفَتْحُ ۟ۙ",
+          "numberInSurah": 1,
+          "juz": 30,
+          "manzil": 7,
+          "page": 603,
+          "ruku": 552,
+          "hizbQuarter": 240,
+          "sajda": false
+        },
+        {
+          "number": 6215,
+          "text": "وَرَاَیْتَ النَّاسَ یَدْخُلُوْنَ فِیْ دِیْنِ اللّٰهِ اَفْوَاجًا ۟ۙ",
+          "numberInSurah": 2,
+          "juz": 30,
+          "manzil": 7,
+          "page": 603,
+          "ruku": 552,
+          "hizbQuarter": 240,
+          "sajda": false
+        },
+        {
+          "number": 6216,
+          "text": "فَسَبِّحْ بِحَمْدِ رَبِّكَ وَاسْتَغْفِرْهُ ؔؕ اِنَّهٗ كَانَ تَوَّابًا ۟۠",
+          "numberInSurah": 3,
+          "juz": 30,
+          "manzil": 7,
+          "page": 603,
+          "ruku": 552,
+          "hizbQuarter": 240,
+          "sajda": false
+        }
+      ],
+      "edition": {
+        "identifier": "quran-uthmani",
+        "language": "ar",
+        "name": "القرآن الكريم برسم العثماني (uthmani)",
+        "englishName": "Uthmani",
+        "format": "text",
+        "type": "quran",
+        "direction": "rtl"
+      },
+      "scriptIdentifier": "quran-indopak-nastaleeq"
+    },
+    {
+      "number": 110,
+      "name": "سُورَةُ النَّصۡرِ",
+      "englishName": "An-Nasr",
+      "englishNameTranslation": "Divine Support",
+      "revelationType": "Medinan",
+      "numberOfAyahs": 3,
+      "ayahs": [
+        {
+          "number": 6214,
+          "text": "When the victory of Allah has come and the conquest,",
+          "numberInSurah": 1,
+          "juz": 30,
+          "manzil": 7,
+          "page": 603,
+          "ruku": 552,
+          "hizbQuarter": 240,
+          "sajda": false
+        },
+        {
+          "number": 6215,
+          "text": "And you see the people entering into the religion of Allah in multitudes,",
+          "numberInSurah": 2,
+          "juz": 30,
+          "manzil": 7,
+          "page": 603,
+          "ruku": 552,
+          "hizbQuarter": 240,
+          "sajda": false
+        },
+        {
+          "number": 6216,
+          "text": "Then exalt [Him] with praise of your Lord and ask forgiveness of Him. Indeed, He is ever Accepting of repentance.",
+          "numberInSurah": 3,
+          "juz": 30,
+          "manzil": 7,
+          "page": 603,
+          "ruku": 552,
+          "hizbQuarter": 240,
+          "sajda": false
+        }
+      ],
+      "edition": {
+        "identifier": "en.sahih",
+        "language": "en",
+        "name": "Saheeh International",
+        "englishName": "Saheeh International",
+        "format": "text",
+        "type": "translation",
+        "direction": "ltr"
+      }
+    },
+    {
+      "number": 110,
+      "name": "سُورَةُ النَّصۡرِ",
+      "englishName": "An-Nasr",
+      "englishNameTranslation": "Divine Support",
+      "revelationType": "Medinan",
+      "numberOfAyahs": 3,
+      "ayahs": [
+        {
+          "number": 6214,
+          "text": "جب خدا کی مدد آ پہنچی اور فتح (حاصل ہو گئی)",
+          "numberInSurah": 1,
+          "juz": 30,
+          "manzil": 7,
+          "page": 603,
+          "ruku": 552,
+          "hizbQuarter": 240,
+          "sajda": false
+        },
+        {
+          "number": 6215,
+          "text": "اور تم نے دیکھ لیا کہ لوگ غول کے غول خدا کے دین میں داخل ہو رہے ہیں",
+          "numberInSurah": 2,
+          "juz": 30,
+          "manzil": 7,
+          "page": 603,
+          "ruku": 552,
+          "hizbQuarter": 240,
+          "sajda": false
+        },
+        {
+          "number": 6216,
+          "text": "تو اپنے پروردگار کی تعریف کے ساتھ تسبیح کرو اور اس سے مغفرت مانگو، بے شک وہ معاف کرنے والا ہے",
+          "numberInSurah": 3,
+          "juz": 30,
+          "manzil": 7,
+          "page": 603,
+          "ruku": 552,
+          "hizbQuarter": 240,
+          "sajda": false
+        }
+      ],
+      "edition": {
+        "identifier": "ur.jalandhry",
+        "language": "ur",
+        "name": "جالندہری",
+        "englishName": "Fateh Muhammad Jalandhry",
+        "format": "text",
+        "type": "translation",
+        "direction": "rtl"
+      }
+    }
+  ]
+}
