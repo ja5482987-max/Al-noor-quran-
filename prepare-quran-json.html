@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Al-Noor Quran JSON Exporter</title>
+<style>
+  body{font-family:Arial,sans-serif;max-width:760px;margin:40px auto;padding:0 18px;background:#0b1018;color:#f5f5f5;line-height:1.6}
+  h1{color:#e5c158}button{background:#e5c158;color:#101010;border:0;border-radius:8px;padding:13px 18px;font-weight:700;cursor:pointer}
+  button:disabled{opacity:.5;cursor:wait}#status{white-space:pre-wrap;background:#151f2b;padding:14px;border-radius:8px;margin-top:16px}
+  small{color:#b9c2cf}code{color:#f5dfa0}
+</style>
+</head>
+<body>
+<h1>Al-Noor — Quran JSON Exporter</h1>
+<p>This one-time helper prepares the first test files for the GitHub repository. It does not modify your app.</p>
+<p>It downloads the 114-Surah index and Surah Al-Fatihah with Arabic Uthmani, Saheeh International English, and Urdu Jalandhry. It also attempts the legacy IndoPak Nastaleeq source; if that source is unavailable, the exporter keeps the Uthmani Arabic text and clearly labels it as a fallback.</p>
+<button id="export">Prepare and download JSON files</button>
+<div id="status">Ready. Internet connection required.</div>
+<p><small>Source identifiers: <code>quran-uthmani</code>, <code>en.sahih</code>, <code>ur.jalandhry</code>. Verify the Arabic and translations before publishing the files.</small></p>
+<script>
+const API = "https://api.alquran.cloud/v1";
+const LEGACY_INDO_PAK = "https://api.quran.com/api/v4";
+const statusBox = document.getElementById("status");
+const button = document.getElementById("export");
+function downloadJson(filename, data) {
+  const blob = new Blob([JSON.stringify(data, null, 2)], { type: "application/json;charset=utf-8" });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href = url; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 1500);
+}
+async function getJson(url) {
+  const response = await fetch(url);
+  if (!response.ok) throw new Error(`Request failed (${response.status}): ${url}`);
+  return response.json();
+}
+button.addEventListener("click", async () => {
+  button.disabled = true;
+  try {
+    statusBox.textContent = "1/3 — Downloading and validating the 114-Surah index…";
+    const listResponse = await getJson(`${API}/surah`);
+    const surahs = listResponse?.data;
+    if (listResponse?.code !== 200 || !Array.isArray(surahs) || surahs.length !== 114) {
+      throw new Error("Surah index validation failed: expected exactly 114 Surahs.");
+    }
+
+    statusBox.textContent = "2/3 — Downloading Al-Fatihah Arabic, English and Urdu…";
+    const response = await getJson(`${API}/surah/1/editions/quran-uthmani,en.sahih,ur.jalandhry`);
+    if (response?.code !== 200 || !Array.isArray(response.data) || response.data.length !== 3) {
+      throw new Error("Al-Fatihah edition response was incomplete.");
+    }
+    const editions = response.data;
+    const expected = surahs[0].numberOfAyahs;
+    if (!editions.every(item => Array.isArray(item.ayahs) && item.ayahs.length === expected)) {
+      throw new Error(`Ayah count mismatch. Expected ${expected} in all three editions.`);
+    }
+
+    let scriptIdentifier = "quran-uthmani-fallback";
+    try {
+      statusBox.textContent = "2/3 — Trying the legacy IndoPak Nastaleeq source…";
+      const indo = await getJson(`${LEGACY_INDO_PAK}/verses/by_chapter/1?fields=text_indopak_nastaleeq&per_page=300`);
+      const rows = Array.isArray(indo?.verses) ? indo.verses : [];
+      const map = new Map();
+      for (const row of rows) {
+        const match = String(row?.verse_key || "").match(/^1:(\d+)$/);
+        const text = typeof row?.text_indopak_nastaleeq === "string" ? row.text_indopak_nastaleeq.trim() : "";
+        if (match && text) map.set(Number(match[1]), text);
+      }
+      if (map.size === expected) {
+        editions[0].ayahs = editions[0].ayahs.map(ayah => ({ ...ayah, text: map.get(Number(ayah.numberInSurah)) }));
+        scriptIdentifier = "quran-indopak-nastaleeq";
+      }
+    } catch (error) {
+      console.warn("IndoPak source unavailable; retaining Uthmani Arabic.", error);
+    }
+    editions[0].scriptIdentifier = scriptIdentifier;
+
+    const surahFile = {
+      schemaVersion: 1,
+      surahNumber: 1,
+      surahName: surahs[0].englishName,
+      source: "AlQuran Cloud API",
+      generatedAt: new Date().toISOString(),
+      scriptIdentifier,
+      editionIdentifiers: ["quran-uthmani", "en.sahih", "ur.jalandhry"],
+      editions
+    };
+
+    statusBox.textContent = "3/3 — Exporting files. Upload these to the repository paths shown below…";
+    downloadJson("surahs.json", surahs);
+    setTimeout(() => downloadJson("001.json", surahFile), 500);
+    statusBox.textContent = "Done. Upload surahs.json to the repository root and 001.json inside a folder named surahs/. Check the downloaded 001.json before publishing. Arabic script: " + scriptIdentifier;
+  } catch (error) {
+    statusBox.textContent = "ERROR: " + (error?.message || String(error));
+  } finally {
+    button.disabled = false;
+  }
+});
+</script>
+</body>
+</html>
